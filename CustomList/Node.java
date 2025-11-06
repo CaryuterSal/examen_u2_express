@@ -1,0 +1,16 @@
+package CustomList;
+
+public class Node<T> {
+
+    T data;
+    Node<T> next;
+
+
+    public Node(T data){
+        this.data = data;
+    }
+
+    public boolean hasNext(){
+        return next != null;
+    }
+}
